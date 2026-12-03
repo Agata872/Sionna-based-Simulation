@@ -1,0 +1,2252 @@
+{
+  "layout_points": 10836,
+  "raw_prbs": 541800,
+  "plots_points": 1050,
+  "estimates": 903,
+  "statuses": {
+    "ok": 10621,
+    "frozen_infeasible": 199,
+    "indep_power_exceed": 16
+  },
+  "mean_declines": {
+    "48-64": 113,
+    "32-48": 1
+  },
+  "feasible_mean_declines": {
+    "48-64": 106
+  },
+  "mod_64_minus_48": [
+    {
+      "noise": -90,
+      "mean": -0.05484846566179632,
+      "ci": [
+        -0.08192398578367485,
+        -0.030358024259734197
+      ],
+      "by_layout": [
+        -0.03576334471026854,
+        -0.010911788579278436,
+        -0.0714691405753598,
+        -0.06889017912324391,
+        -0.0252099801273431,
+        -0.0055862769849568394,
+        -0.05705231361199026,
+        -0.14574059493948965,
+        -0.08431088957042476,
+        -0.004119395469096787,
+        -0.1342905042588569,
+        -0.014837179991246785
+      ],
+      "se48": 48.52402762767108,
+      "se64": 48.46917916200928
+    },
+    {
+      "noise": -70,
+      "mean": -0.053652917573548876,
+      "ci": [
+        -0.08040996349009795,
+        -0.02945018847018371
+      ],
+      "by_layout": [
+        -0.03454865759130499,
+        -0.01069846555141396,
+        -0.07063787332113591,
+        -0.06706016786937141,
+        -0.024171318602029146,
+        -0.0053906344078882285,
+        -0.0550751011561772,
+        -0.14369817385449934,
+        -0.08291067563502352,
+        -0.00398851845518422,
+        -0.13200569370704685,
+        -0.013649730731511767
+      ],
+      "se48": 22.10303401530089,
+      "se64": 22.049381097727338
+    },
+    {
+      "noise": -50,
+      "mean": -0.019110686857260306,
+      "ci": [
+        -0.031110085324254973,
+        -0.008717812636070387
+      ],
+      "by_layout": [
+        -0.00803515817372813,
+        -0.003694241154948319,
+        -0.03266297589278766,
+        -0.0186082890082937,
+        -0.005015038652940618,
+        -0.0012008981337563451,
+        -0.01252550431677868,
+        -0.06405873481890145,
+        -0.031496903304768065,
+        -0.0009675376846811634,
+        -0.04950146543756295,
+        -0.00156149570797659
+      ],
+      "se48": 2.3932070953569493,
+      "se64": 2.374096408499689
+    }
+  ],
+  "ideal_layout_64_minus_48": [
+    {
+      "layout": 4410,
+      "noise": -90,
+      "change": -0.035776432213496745
+    },
+    {
+      "layout": 4410,
+      "noise": -70,
+      "change": -0.03456511984623479
+    },
+    {
+      "layout": 4410,
+      "noise": -50,
+      "change": -0.008040378807121537
+    },
+    {
+      "layout": 4411,
+      "noise": -90,
+      "change": -0.010943675713430991
+    },
+    {
+      "layout": 4411,
+      "noise": -70,
+      "change": -0.010732186265744658
+    },
+    {
+      "layout": 4411,
+      "noise": -50,
+      "change": -0.0037071032645371814
+    },
+    {
+      "layout": 4412,
+      "noise": -90,
+      "change": -0.07146934027620602
+    },
+    {
+      "layout": 4412,
+      "noise": -70,
+      "change": -0.0706369378801066
+    },
+    {
+      "layout": 4412,
+      "noise": -50,
+      "change": -0.03266607926919054
+    },
+    {
+      "layout": 4413,
+      "noise": -90,
+      "change": -0.06888154315762407
+    },
+    {
+      "layout": 4413,
+      "noise": -70,
+      "change": -0.06705319550466364
+    },
+    {
+      "layout": 4413,
+      "noise": -50,
+      "change": -0.018608794625845665
+    },
+    {
+      "layout": 4414,
+      "noise": -90,
+      "change": -0.02518707804311802
+    },
+    {
+      "layout": 4414,
+      "noise": -70,
+      "change": -0.02415033532477885
+    },
+    {
+      "layout": 4414,
+      "noise": -50,
+      "change": -0.005008706515101162
+    },
+    {
+      "layout": 4415,
+      "noise": -90,
+      "change": -0.005574225872477853
+    },
+    {
+      "layout": 4415,
+      "noise": -70,
+      "change": -0.005381350409845318
+    },
+    {
+      "layout": 4415,
+      "noise": -50,
+      "change": -0.0012000234189665404
+    },
+    {
+      "layout": 4416,
+      "noise": -90,
+      "change": -0.05704192407699139
+    },
+    {
+      "layout": 4416,
+      "noise": -70,
+      "change": -0.055066567689106664
+    },
+    {
+      "layout": 4416,
+      "noise": -50,
+      "change": -0.012526278995503253
+    },
+    {
+      "layout": 4417,
+      "noise": -90,
+      "change": -0.14571261485467674
+    },
+    {
+      "layout": 4417,
+      "noise": -70,
+      "change": -0.14369125654132084
+    },
+    {
+      "layout": 4417,
+      "noise": -50,
+      "change": -0.06406804213077605
+    },
+    {
+      "layout": 4418,
+      "noise": -90,
+      "change": -0.08431811494728493
+    },
+    {
+      "layout": 4418,
+      "noise": -70,
+      "change": -0.08292564085786915
+    },
+    {
+      "layout": 4418,
+      "noise": -50,
+      "change": -0.031508436327072
+    },
+    {
+      "layout": 4419,
+      "noise": -90,
+      "change": -0.004124203800067505
+    },
+    {
+      "layout": 4419,
+      "noise": -70,
+      "change": -0.003995912712993999
+    },
+    {
+      "layout": 4419,
+      "noise": -50,
+      "change": -0.0009699857673407397
+    },
+    {
+      "layout": 4420,
+      "noise": -90,
+      "change": -0.13430141999069606
+    },
+    {
+      "layout": 4420,
+      "noise": -70,
+      "change": -0.1320168787969692
+    },
+    {
+      "layout": 4420,
+      "noise": -50,
+      "change": -0.04951503587225771
+    },
+    {
+      "layout": 4421,
+      "noise": -90,
+      "change": -0.014822800959836258
+    },
+    {
+      "layout": 4421,
+      "noise": -70,
+      "change": -0.013636520056256742
+    },
+    {
+      "layout": 4421,
+      "noise": -50,
+      "change": -0.0015584737387736157
+    }
+  ],
+  "ideal_prb_64_minus_48": {
+    "n": 1800,
+    "lower": 609,
+    "higher": 1191
+  },
+  "compensation": {
+    "totals": {
+      "matches": 274,
+      "serialized_matches": 12,
+      "strict_matches": 256,
+      "serialized_strict_matches": 9
+    },
+    "matches_by_noise": {
+      "-70": 70,
+      "-50": 204
+    },
+    "example": {
+      "layout": 4410,
+      "noise": -70,
+      "split": "7-2x",
+      "codec": "bfp",
+      "width": 3,
+      "base_N": 4,
+      "augmented_N": 8,
+      "base_SE": 10.477210712541284,
+      "fixed_SE": 9.235802271993697,
+      "augmented_SE": 13.606526781379264,
+      "base_wire": 379168,
+      "augmented_wire": 326812,
+      "saving": 0.13808127268123893
+    },
+    "paired_comparisons": [
+      {
+        "noise": -90,
+        "split": "7-1",
+        "codec": "bfp",
+        "width": 3,
+        "status_ok": false,
+        "fixed_delta": -27.231568054695288,
+        "fixed_ci": [
+          -28.79145205135429,
+          -25.672646725911807
+        ],
+        "augmented_delta": -26.278742528403146,
+        "augmented_ci": [
+          -27.861002714827343,
+          -24.721115500027015
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-1",
+        "codec": "bfp",
+        "width": 4,
+        "status_ok": true,
+        "fixed_delta": -19.267468769267246,
+        "fixed_ci": [
+          -20.775544683576463,
+          -17.769701448436784
+        ],
+        "augmented_delta": -18.31949938817942,
+        "augmented_ci": [
+          -19.845663008656448,
+          -16.811920488386917
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-1",
+        "codec": "bfp",
+        "width": 5,
+        "status_ok": true,
+        "fixed_delta": -11.973869770066125,
+        "fixed_ci": [
+          -13.28580283508575,
+          -10.674034578495364
+        ],
+        "augmented_delta": -11.142553042041335,
+        "augmented_ci": [
+          -12.483731574870157,
+          -9.824176826411959
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-1",
+        "codec": "bfp",
+        "width": 6,
+        "status_ok": true,
+        "fixed_delta": -6.024307685639916,
+        "fixed_ci": [
+          -6.971746170051341,
+          -5.101834751420864
+        ],
+        "augmented_delta": -5.399367656359094,
+        "augmented_ci": [
+          -6.345211324405147,
+          -4.503763167938849
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-1",
+        "codec": "bfp",
+        "width": 7,
+        "status_ok": true,
+        "fixed_delta": -2.259631797882705,
+        "fixed_ci": [
+          -2.7404077191074223,
+          -1.8055696492400233
+        ],
+        "augmented_delta": -1.8664404382145499,
+        "augmented_ci": [
+          -2.3378228822382687,
+          -1.442910203987285
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-1",
+        "codec": "bfp",
+        "width": 8,
+        "status_ok": true,
+        "fixed_delta": -0.5643439845408125,
+        "fixed_ci": [
+          -0.7059653242689501,
+          -0.43484693516709977
+        ],
+        "augmented_delta": -0.30374501843803553,
+        "augmented_ci": [
+          -0.46114015934899955,
+          -0.17166684172413813
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-1",
+        "codec": "bs",
+        "width": 3,
+        "status_ok": true,
+        "fixed_delta": -24.631433196387615,
+        "fixed_ci": [
+          -26.164423645790176,
+          -23.08454528887487
+        ],
+        "augmented_delta": -23.83034142052637,
+        "augmented_ci": [
+          -25.404830832053754,
+          -22.28543472329182
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-1",
+        "codec": "bs",
+        "width": 4,
+        "status_ok": true,
+        "fixed_delta": -16.355584228486382,
+        "fixed_ci": [
+          -17.817050818272,
+          -14.900510248997135
+        ],
+        "augmented_delta": -15.55776340707176,
+        "augmented_ci": [
+          -17.042939184585755,
+          -14.099555761709938
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-1",
+        "codec": "bs",
+        "width": 5,
+        "status_ok": true,
+        "fixed_delta": -9.15474638297205,
+        "fixed_ci": [
+          -10.366730199525357,
+          -7.970163421780803
+        ],
+        "augmented_delta": -8.45866787805752,
+        "augmented_ci": [
+          -9.679491308674535,
+          -7.313122365110297
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-1",
+        "codec": "bs",
+        "width": 6,
+        "status_ok": true,
+        "fixed_delta": -3.947259873092591,
+        "fixed_ci": [
+          -4.690761347132041,
+          -3.2462595943716908
+        ],
+        "augmented_delta": -3.470483501723317,
+        "augmented_ci": [
+          -4.2007268120562795,
+          -2.7994815323942444
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-1",
+        "codec": "bs",
+        "width": 7,
+        "status_ok": true,
+        "fixed_delta": -1.2549070542950613,
+        "fixed_ci": [
+          -1.5562746923676518,
+          -0.978569210873489
+        ],
+        "augmented_delta": -0.9576591868507206,
+        "augmented_ci": [
+          -1.262598505799705,
+          -0.6976602390731798
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-1",
+        "codec": "bs",
+        "width": 8,
+        "status_ok": true,
+        "fixed_delta": -0.283287758467873,
+        "fixed_ci": [
+          -0.3596389548926768,
+          -0.2140124132328228
+        ],
+        "augmented_delta": -0.06209693146265257,
+        "augmented_ci": [
+          -0.17095891973504293,
+          0.04072173338789615
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-1",
+        "codec": "mu",
+        "width": 3,
+        "status_ok": false,
+        "fixed_delta": -27.862961993848643,
+        "fixed_ci": [
+          -29.345780807573437,
+          -26.342679214305797
+        ],
+        "augmented_delta": -27.338451733603364,
+        "augmented_ci": [
+          -28.858992307864263,
+          -25.802178456948056
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-1",
+        "codec": "mu",
+        "width": 4,
+        "status_ok": true,
+        "fixed_delta": -19.931532140857637,
+        "fixed_ci": [
+          -21.417368429884153,
+          -18.434499341846546
+        ],
+        "augmented_delta": -19.174040241472934,
+        "augmented_ci": [
+          -20.702833132846557,
+          -17.672396358980656
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-1",
+        "codec": "mu",
+        "width": 5,
+        "status_ok": false,
+        "fixed_delta": -12.543266734610045,
+        "fixed_ci": [
+          -13.846337327408772,
+          -11.242856507765648
+        ],
+        "augmented_delta": -11.767497187563771,
+        "augmented_ci": [
+          -13.108038838708083,
+          -10.460784274030669
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-1",
+        "codec": "mu",
+        "width": 6,
+        "status_ok": true,
+        "fixed_delta": -6.487627711129844,
+        "fixed_ci": [
+          -7.485860414092455,
+          -5.518383500226493
+        ],
+        "augmented_delta": -5.857876372983827,
+        "augmented_ci": [
+          -6.852934574604861,
+          -4.934780278301661
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-1",
+        "codec": "mu",
+        "width": 7,
+        "status_ok": false,
+        "fixed_delta": -2.463083523444629,
+        "fixed_ci": [
+          -2.9824461822608384,
+          -1.9845440225142865
+        ],
+        "augmented_delta": -2.070937565395375,
+        "augmented_ci": [
+          -2.5830857925299187,
+          -1.6150536750499493
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-1",
+        "codec": "mu",
+        "width": 8,
+        "status_ok": true,
+        "fixed_delta": -0.6280319485098822,
+        "fixed_ci": [
+          -0.7905058734920741,
+          -0.48140855874410443
+        ],
+        "augmented_delta": -0.36216574510783,
+        "augmented_ci": [
+          -0.534451837742555,
+          -0.2180603428666466
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-2x",
+        "codec": "bfp",
+        "width": 3,
+        "status_ok": true,
+        "fixed_delta": -28.98081052141536,
+        "fixed_ci": [
+          -30.59847722682045,
+          -27.302174993517372
+        ],
+        "augmented_delta": -28.979599658924574,
+        "augmented_ci": [
+          -30.597643479348452,
+          -27.30131618238638
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-2x",
+        "codec": "bfp",
+        "width": 4,
+        "status_ok": true,
+        "fixed_delta": -20.480539859885308,
+        "fixed_ci": [
+          -22.051703837708946,
+          -18.852850084860776
+        ],
+        "augmented_delta": -20.474915165989312,
+        "augmented_ci": [
+          -22.047433939397013,
+          -18.844965777855503
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-2x",
+        "codec": "bfp",
+        "width": 5,
+        "status_ok": true,
+        "fixed_delta": -12.45961807160406,
+        "fixed_ci": [
+          -13.881569324162234,
+          -10.998496736364425
+        ],
+        "augmented_delta": -12.438708308880111,
+        "augmented_ci": [
+          -13.864219851079724,
+          -10.977810293000772
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-2x",
+        "codec": "bfp",
+        "width": 6,
+        "status_ok": true,
+        "fixed_delta": -6.775122124715463,
+        "fixed_ci": [
+          -7.8296950429873196,
+          -5.703238462413362
+        ],
+        "augmented_delta": -6.716680158119087,
+        "augmented_ci": [
+          -7.7709992700155395,
+          -5.646167620161215
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-2x",
+        "codec": "bfp",
+        "width": 7,
+        "status_ok": true,
+        "fixed_delta": 0.2620091221092166,
+        "fixed_ci": [
+          0.19177833204031497,
+          0.33462556918596287
+        ],
+        "augmented_delta": 0.4520739421743987,
+        "augmented_ci": [
+          0.32608387770532477,
+          0.588544361497625
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-2x",
+        "codec": "bfp",
+        "width": 8,
+        "status_ok": true,
+        "fixed_delta": 0.25840025713097486,
+        "fixed_ci": [
+          0.18868885284310824,
+          0.33037789216371044
+        ],
+        "augmented_delta": 0.44844091175069895,
+        "augmented_ci": [
+          0.322868170591939,
+          0.5844977174292414
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-2x",
+        "codec": "bs",
+        "width": 3,
+        "status_ok": true,
+        "fixed_delta": -27.88652780412117,
+        "fixed_ci": [
+          -29.546601588363114,
+          -26.165533978103312
+        ],
+        "augmented_delta": -27.885003561721394,
+        "augmented_ci": [
+          -29.544838655940094,
+          -26.163436563873223
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-2x",
+        "codec": "bs",
+        "width": 4,
+        "status_ok": true,
+        "fixed_delta": -19.305412446509667,
+        "fixed_ci": [
+          -20.912013540882143,
+          -17.647422669544362
+        ],
+        "augmented_delta": -19.298439409754153,
+        "augmented_ci": [
+          -20.908000185106253,
+          -17.642146883754013
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-2x",
+        "codec": "bs",
+        "width": 5,
+        "status_ok": true,
+        "fixed_delta": -10.018113478970038,
+        "fixed_ci": [
+          -11.350222827684838,
+          -8.65008713258942
+        ],
+        "augmented_delta": -9.984200128593368,
+        "augmented_ci": [
+          -11.31752945946543,
+          -8.620405826591734
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-2x",
+        "codec": "bs",
+        "width": 6,
+        "status_ok": true,
+        "fixed_delta": -6.369830214190614,
+        "fixed_ci": [
+          -7.452582733327627,
+          -5.2713799809953255
+        ],
+        "augmented_delta": -6.3091357505584105,
+        "augmented_ci": [
+          -7.389240019078736,
+          -5.213292320787268
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-2x",
+        "codec": "bs",
+        "width": 7,
+        "status_ok": true,
+        "fixed_delta": -1.3121274929764966,
+        "fixed_ci": [
+          -1.6265747044487224,
+          -0.9999948561659312
+        ],
+        "augmented_delta": -1.1639789283279722,
+        "augmented_ci": [
+          -1.477717759108392,
+          -0.8692245503319482
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-2x",
+        "codec": "bs",
+        "width": 8,
+        "status_ok": true,
+        "fixed_delta": -0.26184875505268757,
+        "fixed_ci": [
+          -0.331385226630757,
+          -0.19385671745926453
+        ],
+        "augmented_delta": -0.08373439030565659,
+        "augmented_ci": [
+          -0.18172060036310866,
+          0.014901975433765554
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-2x",
+        "codec": "mu",
+        "width": 3,
+        "status_ok": false,
+        "fixed_delta": -26.945688542332135,
+        "fixed_ci": [
+          -28.454828649410345,
+          -25.372951102938007
+        ],
+        "augmented_delta": -26.943978785660693,
+        "augmented_ci": [
+          -28.453882534640027,
+          -25.371062829799175
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-2x",
+        "codec": "mu",
+        "width": 4,
+        "status_ok": false,
+        "fixed_delta": -14.369875334192143,
+        "fixed_ci": [
+          -15.74294469866296,
+          -12.948580393912135
+        ],
+        "augmented_delta": -14.354412735379048,
+        "augmented_ci": [
+          -15.726816666138035,
+          -12.931437233316915
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-2x",
+        "codec": "mu",
+        "width": 5,
+        "status_ok": false,
+        "fixed_delta": -7.974215622824528,
+        "fixed_ci": [
+          -9.035830047471924,
+          -6.891290662756654
+        ],
+        "augmented_delta": -7.926376686684624,
+        "augmented_ci": [
+          -8.988718284356429,
+          -6.846314770780758
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-2x",
+        "codec": "mu",
+        "width": 6,
+        "status_ok": false,
+        "fixed_delta": -8.904065544779955,
+        "fixed_ci": [
+          -10.07865225194919,
+          -7.702221246401636
+        ],
+        "augmented_delta": -8.868065233947865,
+        "augmented_ci": [
+          -10.045461670367992,
+          -7.6689502177544595
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-2x",
+        "codec": "mu",
+        "width": 7,
+        "status_ok": false,
+        "fixed_delta": -3.4237276028169763,
+        "fixed_ci": [
+          -4.061983849233907,
+          -2.7828878358192863
+        ],
+        "augmented_delta": -3.3304452175768,
+        "augmented_ci": [
+          -3.960677074798074,
+          -2.7022239449780696
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -90,
+        "split": "7-2x",
+        "codec": "mu",
+        "width": 8,
+        "status_ok": false,
+        "fixed_delta": 0.6420773732191302,
+        "fixed_ci": [
+          0.47291838841819844,
+          0.8166449278188637
+        ],
+        "augmented_delta": 0.832155248929686,
+        "augmented_ci": [
+          0.621415459883564,
+          1.0442649905624046
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-1",
+        "codec": "bfp",
+        "width": 3,
+        "status_ok": true,
+        "fixed_delta": -5.0387828899266065,
+        "fixed_ci": [
+          -5.901864143891555,
+          -4.217567839479887
+        ],
+        "augmented_delta": -4.523847584198271,
+        "augmented_ci": [
+          -5.361818353650241,
+          -3.7453810622567953
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-1",
+        "codec": "bfp",
+        "width": 4,
+        "status_ok": false,
+        "fixed_delta": -1.8501417687737913,
+        "fixed_ci": [
+          -2.25021015572125,
+          -1.4728428946938166
+        ],
+        "augmented_delta": -1.5181560557812785,
+        "augmented_ci": [
+          -1.9142828169629682,
+          -1.1745787730368002
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-1",
+        "codec": "bfp",
+        "width": 5,
+        "status_ok": true,
+        "fixed_delta": -0.5524707833263335,
+        "fixed_ci": [
+          -0.6855111834881097,
+          -0.4308439787078904
+        ],
+        "augmented_delta": -0.3232857040646649,
+        "augmented_ci": [
+          -0.4748347865249593,
+          -0.19448435116643908
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-1",
+        "codec": "bfp",
+        "width": 6,
+        "status_ok": true,
+        "fixed_delta": -0.15233971563624463,
+        "fixed_ci": [
+          -0.1891663497978465,
+          -0.11877922212982045
+        ],
+        "augmented_delta": 0.044783324030640635,
+        "augmented_ci": [
+          -0.04172758094232915,
+          0.13904440813796265
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-1",
+        "codec": "bfp",
+        "width": 7,
+        "status_ok": true,
+        "fixed_delta": -0.039881893726114136,
+        "fixed_ci": [
+          -0.04938945912833607,
+          -0.03162812538855771
+        ],
+        "augmented_delta": 0.14886103346682647,
+        "augmented_ci": [
+          0.06815928779664762,
+          0.2468626273117779
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -70,
+        "split": "7-1",
+        "codec": "bfp",
+        "width": 8,
+        "status_ok": true,
+        "fixed_delta": -0.008562042333691918,
+        "fixed_ci": [
+          -0.010527818776706402,
+          -0.006797440727289183
+        ],
+        "augmented_delta": 0.17813205199311385,
+        "augmented_ci": [
+          0.09666841639639703,
+          0.2765502315860309
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -70,
+        "split": "7-1",
+        "codec": "bs",
+        "width": 3,
+        "status_ok": true,
+        "fixed_delta": -3.650180148102173,
+        "fixed_ci": [
+          -4.339447812261996,
+          -3.0005764918638795
+        ],
+        "augmented_delta": -3.245643888139233,
+        "augmented_ci": [
+          -3.924868504449245,
+          -2.619093069524783
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-1",
+        "codec": "bs",
+        "width": 4,
+        "status_ok": true,
+        "fixed_delta": -1.1578962695587436,
+        "fixed_ci": [
+          -1.425909403510791,
+          -0.9127231203979328
+        ],
+        "augmented_delta": -0.8873670395765082,
+        "augmented_ci": [
+          -1.1618823034405426,
+          -0.6576987638694775
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-1",
+        "codec": "bs",
+        "width": 5,
+        "status_ok": true,
+        "fixed_delta": -0.30570134624567863,
+        "fixed_ci": [
+          -0.38266569990488725,
+          -0.2368026838648968
+        ],
+        "augmented_delta": -0.09553801809283098,
+        "augmented_ci": [
+          -0.20356072370790784,
+          0.005596352271190912
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-1",
+        "codec": "bs",
+        "width": 6,
+        "status_ok": true,
+        "fixed_delta": -0.08142180119332505,
+        "fixed_ci": [
+          -0.1012595548864067,
+          -0.06384715099632815
+        ],
+        "augmented_delta": 0.1119911538625935,
+        "augmented_ci": [
+          0.030998098253476776,
+          0.20830002505072867
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -70,
+        "split": "7-1",
+        "codec": "bs",
+        "width": 7,
+        "status_ok": true,
+        "fixed_delta": -0.018386223862328837,
+        "fixed_ci": [
+          -0.022995842901290798,
+          -0.01428934928688234
+        ],
+        "augmented_delta": 0.16923172695676314,
+        "augmented_ci": [
+          0.08833358851380585,
+          0.26682636700318657
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -70,
+        "split": "7-1",
+        "codec": "bs",
+        "width": 8,
+        "status_ok": true,
+        "fixed_delta": -0.005213912177506626,
+        "fixed_ci": [
+          -0.006200218844719937,
+          -0.004296902742169518
+        ],
+        "augmented_delta": 0.18135919225854083,
+        "augmented_ci": [
+          0.09987055941529006,
+          0.28060449825357847
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -70,
+        "split": "7-1",
+        "codec": "mu",
+        "width": 3,
+        "status_ok": false,
+        "fixed_delta": -5.649604093864995,
+        "fixed_ci": [
+          -6.477006970784309,
+          -4.856776153482086
+        ],
+        "augmented_delta": -5.348371595077839,
+        "augmented_ci": [
+          -6.164581515000301,
+          -4.57143391905144
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-1",
+        "codec": "mu",
+        "width": 4,
+        "status_ok": true,
+        "fixed_delta": -2.198622676480574,
+        "fixed_ci": [
+          -2.6238514778226896,
+          -1.8041792687843554
+        ],
+        "augmented_delta": -1.8995445225715575,
+        "augmented_ci": [
+          -2.332855463426042,
+          -1.527129083984519
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-1",
+        "codec": "mu",
+        "width": 5,
+        "status_ok": false,
+        "fixed_delta": -0.6402724244684975,
+        "fixed_ci": [
+          -0.7852444316257041,
+          -0.509557055934521
+        ],
+        "augmented_delta": -0.40806730286015797,
+        "augmented_ci": [
+          -0.5694475340124018,
+          -0.27297946390521943
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-1",
+        "codec": "mu",
+        "width": 6,
+        "status_ok": true,
+        "fixed_delta": -0.1912956349903583,
+        "fixed_ci": [
+          -0.23541841750453688,
+          -0.15347249258202958
+        ],
+        "augmented_delta": 0.006985240577757956,
+        "augmented_ci": [
+          -0.08407688486770958,
+          0.10487841743660707
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-1",
+        "codec": "mu",
+        "width": 7,
+        "status_ok": true,
+        "fixed_delta": -0.046790113608420114,
+        "fixed_ci": [
+          -0.057781469648709206,
+          -0.03769423512274347
+        ],
+        "augmented_delta": 0.1422483900529,
+        "augmented_ci": [
+          0.06045141198787746,
+          0.24030496413504276
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -70,
+        "split": "7-1",
+        "codec": "mu",
+        "width": 8,
+        "status_ok": true,
+        "fixed_delta": -0.01170760478459254,
+        "fixed_ci": [
+          -0.013844111300529078,
+          -0.009952754066935672
+        ],
+        "augmented_delta": 0.17515501215539123,
+        "augmented_ci": [
+          0.09337988834511925,
+          0.2735534074083705
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -70,
+        "split": "7-2x",
+        "codec": "bfp",
+        "width": 3,
+        "status_ok": true,
+        "fixed_delta": -5.81917631179127,
+        "fixed_ci": [
+          -6.842157468378191,
+          -4.787916275249781
+        ],
+        "augmented_delta": -5.753804277207404,
+        "augmented_ci": [
+          -6.772162975588342,
+          -4.729768463395475
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-2x",
+        "codec": "bfp",
+        "width": 4,
+        "status_ok": true,
+        "fixed_delta": -2.2651845510500133,
+        "fixed_ci": [
+          -2.713056058600503,
+          -1.8198685607021414
+        ],
+        "augmented_delta": -2.134504097240247,
+        "augmented_ci": [
+          -2.580228205236027,
+          -1.7095922598169693
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-2x",
+        "codec": "bfp",
+        "width": 5,
+        "status_ok": true,
+        "fixed_delta": -0.5522248232665156,
+        "fixed_ci": [
+          -0.6927988716550076,
+          -0.4157856109168623
+        ],
+        "augmented_delta": -0.38408323018319557,
+        "augmented_ci": [
+          -0.5372997612490934,
+          -0.24542107300751392
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-2x",
+        "codec": "bfp",
+        "width": 6,
+        "status_ok": true,
+        "fixed_delta": -0.4918283741392366,
+        "fixed_ci": [
+          -0.5337836297054009,
+          -0.45089026281224986
+        ],
+        "augmented_delta": -0.3112504894056804,
+        "augmented_ci": [
+          -0.39370328977549096,
+          -0.21691170347580385
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-2x",
+        "codec": "bfp",
+        "width": 7,
+        "status_ok": true,
+        "fixed_delta": 0.0036576659304034345,
+        "fixed_ci": [
+          0.002874225032635428,
+          0.00448984183922018
+        ],
+        "augmented_delta": 0.18950046278836533,
+        "augmented_ci": [
+          0.1077210978620167,
+          0.2896714683121891
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-2x",
+        "codec": "bfp",
+        "width": 8,
+        "status_ok": true,
+        "fixed_delta": 0.0015495162336319386,
+        "fixed_ci": [
+          0.0007649522032563416,
+          0.002383188669743237
+        ],
+        "augmented_delta": 0.18741456046011606,
+        "augmented_ci": [
+          0.10563877632456123,
+          0.2876060331096291
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-2x",
+        "codec": "bs",
+        "width": 3,
+        "status_ok": true,
+        "fixed_delta": -5.099316837865822,
+        "fixed_ci": [
+          -6.030703141940638,
+          -4.165018421078054
+        ],
+        "augmented_delta": -5.024299584395559,
+        "augmented_ci": [
+          -5.947606572595829,
+          -4.098598181268718
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-2x",
+        "codec": "bs",
+        "width": 4,
+        "status_ok": true,
+        "fixed_delta": -1.836669910497717,
+        "fixed_ci": [
+          -2.217108886727428,
+          -1.4579780553161548
+        ],
+        "augmented_delta": -1.697903085003075,
+        "augmented_ci": [
+          -2.0793527895057986,
+          -1.3417730887096047
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-2x",
+        "codec": "bs",
+        "width": 5,
+        "status_ok": true,
+        "fixed_delta": -0.5374064425806667,
+        "fixed_ci": [
+          -0.6204649869429105,
+          -0.45627985968898593
+        ],
+        "augmented_delta": -0.36198955222955725,
+        "augmented_ci": [
+          -0.46878386981549874,
+          -0.2601668691186938
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-2x",
+        "codec": "bs",
+        "width": 6,
+        "status_ok": true,
+        "fixed_delta": -0.14781657703969664,
+        "fixed_ci": [
+          -0.18520165573202066,
+          -0.1117241952612771
+        ],
+        "augmented_delta": 0.0332195308125612,
+        "augmented_ci": [
+          -0.048289263335965574,
+          0.12752572111857216
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-2x",
+        "codec": "bs",
+        "width": 7,
+        "status_ok": true,
+        "fixed_delta": -0.06279612593912691,
+        "fixed_ci": [
+          -0.06743994791708255,
+          -0.05828978360906238
+        ],
+        "augmented_delta": 0.12247091487879391,
+        "augmented_ci": [
+          0.04233993113878054,
+          0.21967615220317335
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -70,
+        "split": "7-2x",
+        "codec": "bs",
+        "width": 8,
+        "status_ok": true,
+        "fixed_delta": -0.007128718855740956,
+        "fixed_ci": [
+          -0.007933031428581795,
+          -0.006362661476855293
+        ],
+        "augmented_delta": 0.17861688248794483,
+        "augmented_ci": [
+          0.0971997264217214,
+          0.27817499968616843
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -70,
+        "split": "7-2x",
+        "codec": "mu",
+        "width": 3,
+        "status_ok": true,
+        "fixed_delta": -4.992793815623762,
+        "fixed_ci": [
+          -5.879660758200944,
+          -4.1033491575469725
+        ],
+        "augmented_delta": -4.913186682010679,
+        "augmented_ci": [
+          -5.789304182446685,
+          -4.034718217052729
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-2x",
+        "codec": "mu",
+        "width": 4,
+        "status_ok": true,
+        "fixed_delta": -1.2686698051673524,
+        "fixed_ci": [
+          -1.4598781647572692,
+          -1.0810587469336457
+        ],
+        "augmented_delta": -1.1069246299000712,
+        "augmented_ci": [
+          -1.3047434591311498,
+          -0.9279012019970453
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-2x",
+        "codec": "mu",
+        "width": 5,
+        "status_ok": true,
+        "fixed_delta": -0.9299621063749622,
+        "fixed_ci": [
+          -0.9862390137418232,
+          -0.874297276138624
+        ],
+        "augmented_delta": -0.7513547644342596,
+        "augmented_ci": [
+          -0.8399261338511416,
+          -0.6553462831420287
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-2x",
+        "codec": "mu",
+        "width": 6,
+        "status_ok": true,
+        "fixed_delta": -0.3022077752380463,
+        "fixed_ci": [
+          -0.37692709015007736,
+          -0.2295833778791043
+        ],
+        "augmented_delta": -0.12607936884846507,
+        "augmented_ci": [
+          -0.2261441883178253,
+          -0.025497096548708298
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-2x",
+        "codec": "mu",
+        "width": 7,
+        "status_ok": true,
+        "fixed_delta": -0.16366976650906295,
+        "fixed_ci": [
+          -0.1799212060615249,
+          -0.1480086054517602
+        ],
+        "augmented_delta": 0.0198990792865071,
+        "augmented_ci": [
+          -0.05897999680111917,
+          0.11442588282696627
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -70,
+        "split": "7-2x",
+        "codec": "mu",
+        "width": 8,
+        "status_ok": true,
+        "fixed_delta": 0.00337573053109382,
+        "fixed_ci": [
+          0.0014333873909946635,
+          0.005375172318002552
+        ],
+        "augmented_delta": 0.18922990202472137,
+        "augmented_ci": [
+          0.10697366664709863,
+          0.28942229758456933
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -50,
+        "split": "7-1",
+        "codec": "bfp",
+        "width": 3,
+        "status_ok": true,
+        "fixed_delta": -0.21796358458897755,
+        "fixed_ci": [
+          -0.270537807434119,
+          -0.16898915866802838
+        ],
+        "augmented_delta": -0.15492614767710397,
+        "augmented_ci": [
+          -0.2066929941560625,
+          -0.11175173031620692
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -50,
+        "split": "7-1",
+        "codec": "bfp",
+        "width": 4,
+        "status_ok": true,
+        "fixed_delta": -0.0701744507625633,
+        "fixed_ci": [
+          -0.0858661115092163,
+          -0.0557553883716298
+        ],
+        "augmented_delta": -0.005252742428701995,
+        "augmented_ci": [
+          -0.03613382165187564,
+          0.028679598571285218
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -50,
+        "split": "7-1",
+        "codec": "bfp",
+        "width": 5,
+        "status_ok": true,
+        "fixed_delta": -0.021162471940535093,
+        "fixed_ci": [
+          -0.025613294347017958,
+          -0.017065132376013314
+        ],
+        "augmented_delta": 0.043853336073988614,
+        "augmented_ci": [
+          0.013486663913034122,
+          0.08002922656478888
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -50,
+        "split": "7-1",
+        "codec": "bfp",
+        "width": 6,
+        "status_ok": false,
+        "fixed_delta": -0.008007343337515183,
+        "fixed_ci": [
+          -0.009643954556052117,
+          -0.0064223475910067445
+        ],
+        "augmented_delta": 0.057698830395199185,
+        "augmented_ci": [
+          0.026399257025363363,
+          0.09487498188386881
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -50,
+        "split": "7-1",
+        "codec": "bfp",
+        "width": 7,
+        "status_ok": false,
+        "fixed_delta": -0.002865033286712726,
+        "fixed_ci": [
+          -0.003496855744071213,
+          -0.002262035655054587
+        ],
+        "augmented_delta": 0.06285624077768598,
+        "augmented_ci": [
+          0.031017271387877035,
+          0.10018196597927723
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -50,
+        "split": "7-1",
+        "codec": "bfp",
+        "width": 8,
+        "status_ok": true,
+        "fixed_delta": -0.0008215308041649531,
+        "fixed_ci": [
+          -0.001011987669075232,
+          -0.0006419834175476228
+        ],
+        "augmented_delta": 0.06512420068228446,
+        "augmented_ci": [
+          0.03315513573708767,
+          0.1026460306497051
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -50,
+        "split": "7-1",
+        "codec": "bs",
+        "width": 3,
+        "status_ok": true,
+        "fixed_delta": -0.14759150042547328,
+        "fixed_ci": [
+          -0.181289807576105,
+          -0.11507193511178065
+        ],
+        "augmented_delta": -0.07969878600205267,
+        "augmented_ci": [
+          -0.11577994133523462,
+          -0.04636532176683157
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -50,
+        "split": "7-1",
+        "codec": "bs",
+        "width": 4,
+        "status_ok": true,
+        "fixed_delta": -0.05009191339146581,
+        "fixed_ci": [
+          -0.060803989735761094,
+          -0.03945732740418212
+        ],
+        "augmented_delta": 0.016996442547903928,
+        "augmented_ci": [
+          -0.01144140778448917,
+          0.05078187013995519
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -50,
+        "split": "7-1",
+        "codec": "bs",
+        "width": 5,
+        "status_ok": true,
+        "fixed_delta": -0.013821652589283232,
+        "fixed_ci": [
+          -0.01719297016467079,
+          -0.010724433649663391
+        ],
+        "augmented_delta": 0.05274170635916381,
+        "augmented_ci": [
+          0.021582326354192726,
+          0.08982731263855268
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -50,
+        "split": "7-1",
+        "codec": "bs",
+        "width": 6,
+        "status_ok": true,
+        "fixed_delta": -0.005646239876726726,
+        "fixed_ci": [
+          -0.007010108932875889,
+          -0.004389741890131019
+        ],
+        "augmented_delta": 0.06070748241383509,
+        "augmented_ci": [
+          0.02911150614360059,
+          0.09813812741962337
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -50,
+        "split": "7-1",
+        "codec": "bs",
+        "width": 7,
+        "status_ok": true,
+        "fixed_delta": -0.0013163007270107034,
+        "fixed_ci": [
+          -0.0016135234037196597,
+          -0.0010493487828772705
+        ],
+        "augmented_delta": 0.06477852283488016,
+        "augmented_ci": [
+          0.032833121947746666,
+          0.1022597759986737
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -50,
+        "split": "7-1",
+        "codec": "bs",
+        "width": 8,
+        "status_ok": true,
+        "fixed_delta": -0.0007132176775323148,
+        "fixed_ci": [
+          -0.0008736051295733058,
+          -0.0005609169992918749
+        ],
+        "augmented_delta": 0.06525075924938852,
+        "augmented_ci": [
+          0.033233896881886785,
+          0.102787532444766
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -50,
+        "split": "7-1",
+        "codec": "mu",
+        "width": 3,
+        "status_ok": false,
+        "fixed_delta": -0.41838555041444087,
+        "fixed_ci": [
+          -0.5051374893421758,
+          -0.3337620548133254
+        ],
+        "augmented_delta": -0.3820674733723499,
+        "augmented_ci": [
+          -0.46577197264459685,
+          -0.3041459350298961
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -50,
+        "split": "7-1",
+        "codec": "mu",
+        "width": 4,
+        "status_ok": true,
+        "fixed_delta": -0.14867057520325153,
+        "fixed_ci": [
+          -0.181514655956504,
+          -0.11785102522098785
+        ],
+        "augmented_delta": -0.08849798460533533,
+        "augmented_ci": [
+          -0.12891523317042458,
+          -0.052768457404526084
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -50,
+        "split": "7-1",
+        "codec": "mu",
+        "width": 5,
+        "status_ok": false,
+        "fixed_delta": -0.03374130496880997,
+        "fixed_ci": [
+          -0.04178691202458713,
+          -0.026899004968358474
+        ],
+        "augmented_delta": 0.030218535995928608,
+        "augmented_ci": [
+          0.00021404202072549048,
+          0.06596265901321591
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -50,
+        "split": "7-1",
+        "codec": "mu",
+        "width": 6,
+        "status_ok": true,
+        "fixed_delta": -0.015516781267524907,
+        "fixed_ci": [
+          -0.01895453405367922,
+          -0.012412253885139458
+        ],
+        "augmented_delta": 0.04963193976738869,
+        "augmented_ci": [
+          0.018910191407213048,
+          0.08632435184726592
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -50,
+        "split": "7-1",
+        "codec": "mu",
+        "width": 7,
+        "status_ok": true,
+        "fixed_delta": -0.004026557324938655,
+        "fixed_ci": [
+          -0.004955827111947618,
+          -0.0031635908544407113
+        ],
+        "augmented_delta": 0.061809431273182426,
+        "augmented_ci": [
+          0.02991788593392766,
+          0.09939751688191592
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -50,
+        "split": "7-1",
+        "codec": "mu",
+        "width": 8,
+        "status_ok": true,
+        "fixed_delta": -0.0014631493208093576,
+        "fixed_ci": [
+          -0.0017050261928091824,
+          -0.001206074070182145
+        ],
+        "augmented_delta": 0.06442991219925587,
+        "augmented_ci": [
+          0.03246010010435942,
+          0.1019528641562609
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -50,
+        "split": "7-2x",
+        "codec": "bfp",
+        "width": 3,
+        "status_ok": true,
+        "fixed_delta": -0.175888062534134,
+        "fixed_ci": [
+          -0.21937272308322242,
+          -0.13320649551330377
+        ],
+        "augmented_delta": -0.11577761886938302,
+        "augmented_ci": [
+          -0.15966803731881524,
+          -0.07702238003097896
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -50,
+        "split": "7-2x",
+        "codec": "bfp",
+        "width": 4,
+        "status_ok": true,
+        "fixed_delta": -0.1571466196966467,
+        "fixed_ci": [
+          -0.1895162120026392,
+          -0.12460104223786624
+        ],
+        "augmented_delta": -0.09511511552419584,
+        "augmented_ci": [
+          -0.1298766047629316,
+          -0.061696201079524456
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -50,
+        "split": "7-2x",
+        "codec": "bfp",
+        "width": 5,
+        "status_ok": true,
+        "fixed_delta": -0.017383111959622482,
+        "fixed_ci": [
+          -0.02112918895975946,
+          -0.013702653505177414
+        ],
+        "augmented_delta": 0.04800431118148842,
+        "augmented_ci": [
+          0.017743546336917295,
+          0.0840818441440244
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -50,
+        "split": "7-2x",
+        "codec": "bfp",
+        "width": 6,
+        "status_ok": true,
+        "fixed_delta": -0.1144846259820144,
+        "fixed_ci": [
+          -0.13639658612560693,
+          -0.09231155707910732
+        ],
+        "augmented_delta": -0.05120486349796268,
+        "augmented_ci": [
+          -0.07999227738946513,
+          -0.020024068645238997
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -50,
+        "split": "7-2x",
+        "codec": "bfp",
+        "width": 7,
+        "status_ok": true,
+        "fixed_delta": 0.00034047358621195717,
+        "fixed_ci": [
+          0.0002602532850908585,
+          0.0004253096564910398
+        ],
+        "augmented_delta": 0.0661909144452573,
+        "augmented_ci": [
+          0.03403521444818513,
+          0.10392522861365376
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -50,
+        "split": "7-2x",
+        "codec": "bfp",
+        "width": 8,
+        "status_ok": true,
+        "fixed_delta": -0.00034719311296878735,
+        "fixed_ci": [
+          -0.00040186364167163436,
+          -0.0002902521463927291
+        ],
+        "augmented_delta": 0.06548747433707393,
+        "augmented_ci": [
+          0.03341667446870614,
+          0.10309960589346372
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -50,
+        "split": "7-2x",
+        "codec": "bs",
+        "width": 3,
+        "status_ok": true,
+        "fixed_delta": -0.16083717252740137,
+        "fixed_ci": [
+          -0.2000972313768972,
+          -0.12247254435372265
+        ],
+        "augmented_delta": -0.09977445792909011,
+        "augmented_ci": [
+          -0.14090780634624606,
+          -0.06338617207560622
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -50,
+        "split": "7-2x",
+        "codec": "bs",
+        "width": 4,
+        "status_ok": true,
+        "fixed_delta": -0.11627634358741895,
+        "fixed_ci": [
+          -0.14010104992224362,
+          -0.09243417990182118
+        ],
+        "augmented_delta": -0.053237891061722185,
+        "augmented_ci": [
+          -0.08309863533184485,
+          -0.021729368719505197
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -50,
+        "split": "7-2x",
+        "codec": "bs",
+        "width": 5,
+        "status_ok": true,
+        "fixed_delta": -0.0816507543014724,
+        "fixed_ci": [
+          -0.09755713097167111,
+          -0.06570186021248779
+        ],
+        "augmented_delta": -0.01762764207329783,
+        "augmented_ci": [
+          -0.04558394004120161,
+          0.014429264919499318
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -50,
+        "split": "7-2x",
+        "codec": "bs",
+        "width": 6,
+        "status_ok": true,
+        "fixed_delta": -0.006447343251202331,
+        "fixed_ci": [
+          -0.007898182464349307,
+          -0.0050022691562465445
+        ],
+        "augmented_delta": 0.05926336489642322,
+        "augmented_ci": [
+          0.027943215330751583,
+          0.0962837279131585
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -50,
+        "split": "7-2x",
+        "codec": "bs",
+        "width": 7,
+        "status_ok": true,
+        "fixed_delta": -0.015743642148379793,
+        "fixed_ci": [
+          -0.01872240176920314,
+          -0.01274266564309711
+        ],
+        "augmented_delta": 0.049792252584336484,
+        "augmented_ci": [
+          0.01942017399498603,
+          0.08620356084541343
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -50,
+        "split": "7-2x",
+        "codec": "bs",
+        "width": 8,
+        "status_ok": true,
+        "fixed_delta": -0.0014904957121846067,
+        "fixed_ci": [
+          -0.0017851634708654224,
+          -0.0011943791440387549
+        ],
+        "augmented_delta": 0.06436469189035231,
+        "augmented_ci": [
+          0.03247175882202283,
+          0.10176261460724306
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -50,
+        "split": "7-2x",
+        "codec": "mu",
+        "width": 3,
+        "status_ok": true,
+        "fixed_delta": -0.22805998340743674,
+        "fixed_ci": [
+          -0.27889799001711973,
+          -0.177426228844836
+        ],
+        "augmented_delta": -0.16871456806596088,
+        "augmented_ci": [
+          -0.21772867467285204,
+          -0.12561937843672222
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -50,
+        "split": "7-2x",
+        "codec": "mu",
+        "width": 4,
+        "status_ok": true,
+        "fixed_delta": -0.18683238514818326,
+        "fixed_ci": [
+          -0.22362770696312112,
+          -0.14990822039062252
+        ],
+        "augmented_delta": -0.1252662163680721,
+        "augmented_ci": [
+          -0.1626806221244108,
+          -0.09077716261359148
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -50,
+        "split": "7-2x",
+        "codec": "mu",
+        "width": 5,
+        "status_ok": true,
+        "fixed_delta": -0.2367297502785551,
+        "fixed_ci": [
+          -0.2826987324390331,
+          -0.1904435631875445
+        ],
+        "augmented_delta": -0.176239292222404,
+        "augmented_ci": [
+          -0.2199430276441184,
+          -0.13707649598868546
+        ],
+        "compensation": false
+      },
+      {
+        "noise": -50,
+        "split": "7-2x",
+        "codec": "mu",
+        "width": 6,
+        "status_ok": true,
+        "fixed_delta": -0.013681553403791421,
+        "fixed_ci": [
+          -0.016445085662218636,
+          -0.010929584327147527
+        ],
+        "augmented_delta": 0.05184968635115624,
+        "augmented_ci": [
+          0.02121350174349276,
+          0.08856423218362551
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -50,
+        "split": "7-2x",
+        "codec": "mu",
+        "width": 7,
+        "status_ok": true,
+        "fixed_delta": -0.03595329646546941,
+        "fixed_ci": [
+          -0.042892481276982315,
+          -0.028932427519812294
+        ],
+        "augmented_delta": 0.029117158903045948,
+        "augmented_ci": [
+          0.0003715339009475477,
+          0.06351955557773506
+        ],
+        "compensation": true
+      },
+      {
+        "noise": -50,
+        "split": "7-2x",
+        "codec": "mu",
+        "width": 8,
+        "status_ok": true,
+        "fixed_delta": -0.0011418176991922675,
+        "fixed_ci": [
+          -0.0013688166329263974,
+          -0.00090812977345062
+        ],
+        "augmented_delta": 0.06469370493386177,
+        "augmented_ci": [
+          0.03275654094374325,
+          0.10212466764160992
+        ],
+        "compensation": true
+      }
+    ]
+  }
+}
